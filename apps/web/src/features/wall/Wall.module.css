@@ -1,0 +1,79 @@
+.wall {
+  display: grid;
+  grid-template: "title join" auto "titles titles" 1fr / 1fr auto;
+  gap: 2vh 4vw;
+  min-height: 100dvh;
+  background: var(--curtain);
+}
+.wall h1 {
+  grid-area: title;
+  align-self: center;
+  padding: 4vh 0 2vh 4vw;
+  font-size: clamp(2rem, 5.6vw, 7rem);
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  overflow-wrap: anywhere;
+}
+.join {
+  display: flex;
+  grid-area: join;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 4vh 4vw 2vh 0;
+  font-size: clamp(1rem, 1.6vw, 2rem);
+  font-weight: 650;
+  line-height: 1.3;
+}
+.join svg {
+  width: clamp(8rem, 19vh, 20rem);
+  border-radius: 0.5rem;
+}
+.address b {
+  display: block;
+  color: var(--title);
+  letter-spacing: 0.04em;
+}
+.titles {
+  display: flex;
+  grid-area: titles;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5em;
+  padding: 4vh 4vw;
+  background: var(--stage);
+  color: var(--dim);
+  font-size: clamp(1.6rem, 4.2vw, 5rem);
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+}
+.titles p:last-child {
+  color: var(--title);
+}
+/* Before the talk, the code is the most important thing. */
+.wall[data-quiet="true"] {
+  grid-template: "title" auto "join" 1fr / 1fr;
+}
+.wall[data-quiet="true"] .titles {
+  display: none;
+}
+.wall[data-quiet="true"] .join {
+  gap: 4vw;
+  justify-content: center;
+  padding: 4vh 4vw;
+  background: var(--stage);
+  font-size: clamp(1.3rem, 3vw, 3.5rem);
+}
+.wall[data-quiet="true"] .join svg {
+  width: min(56vh, 40vw);
+}
+@media (max-width: 800px) {
+  .wall,
+  .wall[data-quiet="true"] {
+    grid-template: "title" auto "join" auto "titles" 1fr / 1fr;
+  }
+  .join {
+    padding: 0 4vw 2vh;
+  }
+}
