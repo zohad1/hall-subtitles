@@ -1,6 +1,6 @@
 {
   "name": "hall-subtitles",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Subtitles for a whole hall: somebody speaks, everybody reads along on their own phone in their own language.",
   "license": "MIT",
