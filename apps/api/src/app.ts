@@ -134,10 +134,14 @@ export async function createApp(options: Options): Promise<FastifyInstance> {
       const end = setTimeout(() => response.end(), life * 1000);
       raw.on('close', stop);
       response.on('close', stop);
+      // On Vercel, a phone that leaves is an error of the request, and the answer stays open
+      // until we end it.
+      raw.on('error', stop);
       function stop() {
         clearInterval(beat);
         clearTimeout(end);
         leave();
+        if (!response.writableEnded) response.end();
       }
     },
   );

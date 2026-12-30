@@ -1,3 +1,4 @@
+import type { IncomingMessage } from 'node:http';
 import type { FastifyInstance } from 'fastify';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { newKeys } from '../../../packages/wire/src/index.ts';
@@ -118,6 +119,20 @@ describe('a talk', () => {
     const codes = [];
     for (let i = 0; i < 3; i++) codes.push((await app.inject('/api/health')).statusCode);
     expect(codes).toEqual([200, 200, 429]);
+  });
+
+  it('forgets a phone that leaves, if the provider only reports an error', async () => {
+    const app = await start();
+    const requests: IncomingMessage[] = [];
+    app.server.on('request', (request) => requests.push(request));
+    const { code } = await speaker();
+    const laptop = await read(app, code);
+    const phone = await read(app, code, 'en');
+    const readers = () => laptop.events.filter(({ event }) => event === 'readers').at(-1)?.data;
+    await vi.waitFor(() => expect(readers()).toEqual({ en: 1 }), 5000);
+    requests.find(({ url }) => url?.endsWith('lang=en'))?.emit('error', new Error('aborted'));
+    await vi.waitFor(() => expect(phone.isOver()).toBe(true));
+    await vi.waitFor(() => expect(readers()).toEqual({}), 5000);
   });
 
   it('ends a stream before the provider does, and forgets the phone', async () => {
