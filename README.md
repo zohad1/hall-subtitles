@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/zohad1/hall-subtitles/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/zohad1/hall-subtitles/actions/workflows/ci.yml)
 
+**Try it: [hall-subtitles.vercel.app](https://hall-subtitles.vercel.app)**
+
 **One speaks, everybody reads.** Live subtitles for a school evening, a wedding, a mosque, a church or a conference. People scan a code and read along on their own phone, in their own language. No app, no account, and nothing to pay.
 
 ![The start page: one line on the stage, and in the seats phones with the same line in other languages](docs/images/home.webp)
@@ -22,7 +24,7 @@
 | --- | --- |
 | From the end of a sentence to the phone | About 1 second |
 | Words of a test talk that arrived | 62% and 68%, in two runs |
-| A line to 900 phones, server on a laptop | All arrived, 99 of 100 within 50 ms |
+| A line to 200 connections on the real website | All arrived, half within 0.2 seconds, 95 of 100 within 0.8 |
 
 The test talk was spoken by a computer voice into the real speech recognition of Chrome. **A third of the words were missing**, most of them already in what Chrome gave us.
 
