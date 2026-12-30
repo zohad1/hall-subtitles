@@ -1,0 +1,494 @@
+[
+  [2533, 0, "and"],
+  [2592, 0, "and thank"],
+  [2701, 0, "and thank you"],
+  [3074, 0, "and thank you for"],
+  [3259, 0, "and thank you for coming"],
+  [3564, 0, "and thank you for coming to"],
+  [5606, 0, "my"],
+  [5653, 0, "my name"],
+  [5772, 0, "my name is"],
+  [11703, 0, "please"],
+  [11949, 0, "please switch"],
+  [12189, 0, "please switch your"],
+  [12533, 0, "please switch your phone"],
+  [13029, 0, "please switch your phone to"],
+  [13280, 0, "please switch your phone to Si"],
+  [13309, 0, "please switch your phone to silent"],
+  [14049, 0, "please switch your phone to silent but"],
+  [14306, 0, "please switch your phone to silent but do"],
+  [14418, 0, "please switch your phone to silent but do not"],
+  [14516, 0, "please switch your phone to silent but do not put"],
+  [14694, 0, "please switch your phone to silent but do not put the"],
+  [14781, 0, "please switch your phone to silent but do not put the mobile"],
+  [16047, 0, "please switch your phone to silent but do not put the mobile ton"],
+  [16150, 0, "please switch your phone to silent but do not put the mobile tonight"],
+  [16394, 0, "please switch your phone to silent but do not put the mobile tonight your"],
+  [16614, 0, "please switch your phone to silent but do not put the mobile tonight your phone"],
+  [16988, 0, "please switch your phone to silent but do not put the mobile"],
+  [17089, 0, "please switch your phone to silent but do not put the mobile tonight"],
+  [17123, 0, "please switch your phone to silent but do not put the mobile show"],
+  [17176, 0, "please switch your phone to silent but do not put the mobile sure"],
+  [17221, 0, "please switch your phone to silent but do not put the mobile show"],
+  [17290, 0, "please switch your phone to silent but do not put the mobile tonight"],
+  [17353, 0, "please switch your phone to silent but do not put the mobile show you"],
+  [17473, 0, "please switch your phone to silent but do not put the mobile"],
+  [17578, 0, "please switch your phone to silent but do not put the mobile show you every"],
+  [17643, 0, "please switch your phone to silent but do not put the mobile"],
+  [17770, 0, "please switch your phone to silent but do not put the mobile tonight"],
+  [18079, 0, "please switch your phone to silent but do not put the mobile that"],
+  [18314, 0, "please switch your phone to silent but do not put the mobile that I"],
+  [18361, 0, "please switch your phone to silent but do not put the mobile that I say"],
+  [18682, 0, false],
+  [24446, 1, "how"],
+  [24527, 1, "how much"],
+  [25068, 1, "how much water"],
+  [25301, 1, "how much water did"],
+  [25423, 1, "how much water did you"],
+  [25585, 1, "how much water did you drink"],
+  [25822, 1, "how much water did you drink today"],
+  [27211, 1, "how much water did you drink today most"],
+  [27465, 1, "how much water did you drink today most of"],
+  [27564, 1, "how much water did you drink today"],
+  [30625, 1, "how much water did you drink today we"],
+  [30686, 1, "how much water did you drink today"],
+  [30745, 1, "how much water did you drink today we drink"],
+  [31513, 1, "how much water did you drink today we drink and"],
+  [31752, 2, "and"],
+  [31811, 1, "how much water did you drink today we drink and we"],
+  [31876, 2, "and we"],
+  [31973, 1, "how much water did you drink today we drink and we for"],
+  [32014, 2, "and we for"],
+  [32069, 1, "how much water did you drink today we drink and we forget"],
+  [32129, 2, "and we forget"],
+  [32233, 1, "how much water did you drink today we drink and we forget about"],
+  [32351, 2, "and we forget about"],
+  [32505, 1, "how much water did you drink today we drink and we forget about it"],
+  [32597, 2, "and we forget about it"],
+  [32657, 1, "how much water did you drink today we drink and we forget about it"],
+  [32702, 2, "and we forget about it"],
+  [32827, 1, "how much water did you drink today we drink and we forget about it"],
+  [33440, 2, "and we forget about it"],
+  [33935, 2, "and we forget about it but"],
+  [33980, 2, "and we forget about it"],
+  [34150, 1, "how much water did you drink today we drink and we forget about it need"],
+  [34165, 1, false],
+  [34337, 2, "and we forget about it need"],
+  [34394, 2, "and we forget about it means"],
+  [34444, 2, "and we forget about it needs"],
+  [34598, 2, "and we forget about it needs do"],
+  [34689, 2, "and we forget about it needs do not"],
+  [34941, 2, "and we forget about it needs do not for"],
+  [35041, 2, "and we forget about it needs do not forget"],
+  [36354, 2, "and we forget about it needs do not forget every"],
+  [36594, 2, "and we forget about it needs do not forget everyday"],
+  [36858, 2, "and we forget about it needs do not forget everyday the"],
+  [36963, 2, "and we forget about it needs do not forget everyday they"],
+  [37029, 2, "and we forget about it needs do not forget everyday they clean"],
+  [37196, 2, "and we forget about it needs do not forget everyday they clean about"],
+  [37925, 2, "and we forget about it needs do not forget everyday they clean about 100"],
+  [38254, 2, "and we forget about it needs do not forget everyday they clean about 100 and"],
+  [38467, 2, "and we forget about it needs do not forget everyday they clean about 100 and 80"],
+  [38730, 2, "and we forget about it needs do not forget everyday they clean about 100 and 80 l"],
+  [
+    38758,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 lead"
+  ],
+  [38834, 2, "and we forget about it needs do not forget everyday they clean about 100 and 80 l"],
+  [
+    38882,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders"
+  ],
+  [
+    39144,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of"
+  ],
+  [
+    39384,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood"
+  ],
+  [
+    40071,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and"
+  ],
+  [
+    40354,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and the"
+  ],
+  [
+    40407,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they"
+  ],
+  [
+    40500,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send"
+  ],
+  [
+    40753,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send Al"
+  ],
+  [
+    40869,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almo"
+  ],
+  [
+    40987,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost"
+  ],
+  [
+    41245,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all"
+  ],
+  [
+    41428,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of"
+  ],
+  [
+    41567,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it"
+  ],
+  [
+    41634,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back"
+  ],
+  [
+    42964,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last"
+  ],
+  [
+    43303,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year"
+  ],
+  [
+    43578,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we"
+  ],
+  [
+    43722,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we as"
+  ],
+  [
+    43803,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we ask"
+  ],
+  [
+    44041,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we ask 200"
+  ],
+  [
+    44647,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we ask 200 and"
+  ],
+  [
+    45023,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we ask 200 and 4"
+  ],
+  [
+    45296,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we ask 200 and 40"
+  ],
+  [
+    45772,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we ask 200 and 4D family"
+  ],
+  [
+    45905,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we ask 200 and 40 families"
+  ],
+  [
+    46100,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we ask 200 and 40 families in"
+  ],
+  [
+    46184,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we ask 200 and 40 families in this"
+  ],
+  [
+    46330,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we ask 200 and 40 families in this town"
+  ],
+  [
+    46421,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we ask 200 and 40 families in this town hall"
+  ],
+  [
+    48535,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we ask 200 and 40 families in this town hall the"
+  ],
+  [48554, 3, "the"],
+  [
+    48625,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we ask 200 and 40 families in this town hall"
+  ],
+  [
+    48667,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we ask 200 and 40 families in this town hall the answer"
+  ],
+  [48713, 3, "the answer"],
+  [
+    48952,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we ask 200 and 40 families in this town hall"
+  ],
+  [49032, 3, "the answer is"],
+  [49160, 3, "the answer Sur"],
+  [49271, 3, "the answer is surprise"],
+  [49319, 3, "the answer surprise"],
+  [49628, 3, "the answer surprise us"],
+  [
+    50627,
+    2,
+    "and we forget about it needs do not forget everyday they clean about 100 and 80 leaders of blood and they send almost all of it back last year we ask 200 and 40 families in this town hall"
+  ],
+  [50627, 2, false],
+  [50756, 3, "the answer surprise us more"],
+  [50962, 3, "the answer surprise us more than"],
+  [51192, 3, "the answer surprise us more than half"],
+  [51380, 3, "the answer surprise us more than half of"],
+  [51562, 3, "the answer surprise us more than half of the"],
+  [51589, 3, "the answer surprise us more than half of them"],
+  [51673, 3, "the answer surprise us more than half of them keep"],
+  [51841, 3, "the answer surprise us more than half of them keep it"],
+  [52026, 3, "the answer surprise us more than half of them keep it in"],
+  [52160, 3, "the answer surprise us more than half of them keep it in open"],
+  [52566, 3, "the answer surprise us more than half of them keep it in open b"],
+  [52583, 3, "the answer surprise us more than half of them keep it in open buc"],
+  [52625, 3, "the answer surprise us more than half of them keep it in open bucket"],
+  [52744, 3, "the answer surprise us more than half of them keep it in open buckets"],
+  [54005, 3, "the answer surprise us more than half of them keep it in open buckets in"],
+  [54131, 3, "the answer surprise us more than half of them keep it in open buckets in summer"],
+  [55098, 3, "the answer surprise us more than half of them keep it in open buckets in summer buc"],
+  [55112, 3, "the answer surprise us more than half of them keep it in open buckets in summer"],
+  [
+    55149,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer bucket"
+  ],
+  [
+    55390,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer bucket in"
+  ],
+  [
+    55594,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer bucket in the"
+  ],
+  [
+    55647,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer bucket in the sun"
+  ],
+  [55812, 3, "the answer surprise us more than half of them keep it in open buckets in summer"],
+  [
+    55873,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer bucket in the sun be"
+  ],
+  [55907, 3, "the answer surprise us more than half of them keep it in open buckets in summer"],
+  [
+    56035,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer bucket in the sun becom"
+  ],
+  [
+    56108,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer bucket in the sun becomes"
+  ],
+  [
+    56356,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes war"
+  ],
+  [56393, 3, "the answer surprise us more than half of them keep it in open buckets in summer"],
+  [
+    56618,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm wit"
+  ],
+  [
+    56715,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within"
+  ],
+  [
+    56889,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an"
+  ],
+  [
+    57031,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an Ho"
+  ],
+  [57070, 3, "the answer surprise us more than half of them keep it in open buckets in summer"],
+  [
+    57105,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour"
+  ],
+  [
+    57729,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and"
+  ],
+  [
+    58115,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer and war"
+  ],
+  [
+    58190,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and"
+  ],
+  [
+    58312,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and what"
+  ],
+  [
+    58395,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water"
+  ],
+  [
+    58576,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is"
+  ],
+  [
+    58727,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a"
+  ],
+  [
+    58790,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good"
+  ],
+  [
+    59057,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home"
+  ],
+  [
+    59350,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home for"
+  ],
+  [
+    59624,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home for BAC"
+  ],
+  [
+    59706,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home for back"
+  ],
+  [
+    60062,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home for bacteria"
+  ],
+  [
+    61081,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home for bacteria so"
+  ],
+  [
+    61426,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home for bacteria so we"
+  ],
+  [
+    61534,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home for bacteria so we star"
+  ],
+  [
+    61628,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home for bacteria so we started"
+  ],
+  [
+    61975,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home for bacteria so we started a"
+  ],
+  [
+    62151,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home for bacteria so we started a small"
+  ],
+  [
+    62471,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home for bacteria so we started a small project"
+  ],
+  [
+    62801,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home for bacteria so we started a small project with"
+  ],
+  [
+    63073,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home for bacteria so we started a small project with the"
+  ],
+  [
+    63272,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home for bacteria so we started a small project with the children"
+  ],
+  [
+    63776,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home for bacteria so we started a small project with the children of"
+  ],
+  [
+    63972,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home for bacteria so we started a small project with the children of class"
+  ],
+  [
+    64192,
+    3,
+    "the answer surprise us more than half of them keep it in open buckets in summer comes warm within an hour and water is a good home for bacteria so we started a small project with the children of class 9"
+  ]
+]
