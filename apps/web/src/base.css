@@ -1,0 +1,159 @@
+@import "@fontsource-variable/archivo/wdth.css";
+@import "@fontsource-variable/atkinson-hyperlegible-next";
+@import "@fontsource/noto-nastaliq-urdu/arabic-400.css";
+
+:root {
+  /* A theatre: the curtain, the dark behind it, yellow titles above the stage, and a ticket. */
+  --curtain: #b0122b;
+  --curtain-deep: #8a0b20;
+  --stage: #0d0b0e;
+  --stage-2: #1d191f;
+  --rail: #4b434e;
+  --title: #ffe45c;
+  --light: #fff8ec;
+  --dim: #c9bfc6;
+  --ticket: #fff1d6;
+  --ink: #1a1115;
+  --wide: "Archivo Variable", "Arial Black", sans-serif;
+  --text: "Atkinson Hyperlegible Next Variable", system-ui, sans-serif;
+  --nastaliq: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif;
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100dvh;
+  color: var(--light);
+  background: var(--stage);
+  font: 450 1.0625rem / 1.5 var(--text);
+  -webkit-text-size-adjust: 100%;
+}
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+ul,
+ol {
+  list-style: none;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--wide);
+  font-stretch: 125%;
+  text-wrap: balance;
+}
+h2 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.15;
+}
+h3 {
+  font-size: 1.05rem;
+  font-weight: 750;
+  line-height: 1.25;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+a {
+  color: inherit;
+}
+:focus-visible {
+  outline: 3px solid var(--title);
+  outline-offset: 3px;
+}
+:lang(ur) {
+  font-family: var(--nastaliq);
+  line-height: 2.1;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6em;
+  min-height: 3rem;
+  padding: 0.5rem 1.25rem;
+  border: 2px solid currentColor;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: var(--light);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover {
+  background: rgb(255 255 255 / 0.12);
+}
+.button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.main {
+  border-color: var(--title);
+  background: var(--title);
+  color: var(--ink);
+}
+.main:hover {
+  border-color: #fff2a8;
+  background: #fff2a8;
+}
+.small {
+  min-height: 2.5rem;
+  padding: 0.25rem 0.85rem;
+  font-size: 0.95rem;
+}
+.field {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 650;
+}
+.field small {
+  color: var(--dim);
+  font-size: 0.95rem;
+  font-weight: 450;
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.5rem 0.85rem;
+  border: 2px solid var(--rail);
+  border-radius: 0.5rem;
+  background: var(--stage-2);
+  font-weight: 450;
+}
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

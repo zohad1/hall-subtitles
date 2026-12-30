@@ -1,0 +1,16 @@
+.meter {
+  display: block;
+  width: 6rem;
+  height: 0.6rem;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: var(--rail);
+}
+.meter span {
+  display: block;
+  height: 100%;
+  background: var(--title);
+  transform: scaleX(var(--level, 0));
+  transform-origin: left;
+  transition: transform 80ms linear;
+}

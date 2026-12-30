@@ -1,0 +1,64 @@
+.languages {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+.languages li {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--rail);
+}
+.languages h3 {
+  display: flex;
+  justify-content: space-between;
+}
+.languages h3 span {
+  color: var(--title);
+}
+/* Each reader takes a seat, and their phone lights up. */
+.seats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+.seats i {
+  width: 1.15rem;
+  height: 0.95rem;
+  border-radius: 0.35rem 0.35rem 0 0;
+  background: var(--curtain-deep);
+  transition: background 300ms;
+}
+.seats i[data-taken="true"] {
+  background: var(--title);
+  box-shadow: 0 0 0.6rem rgb(255 228 92 / 0.45);
+}
+.by {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+}
+.by > span {
+  flex: 1 1 100%;
+}
+.good {
+  color: var(--dim);
+}
+.missing {
+  color: #ffb4ab;
+}
+.more {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+.more select {
+  flex: 1;
+  min-width: 0;
+  min-height: 2.5rem;
+  padding: 0 0.6rem;
+  border: 2px solid var(--rail);
+  border-radius: 0.5rem;
+  background: var(--stage-2);
+}

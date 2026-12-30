@@ -1,0 +1,31 @@
+.invite {
+  width: min(28rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  padding: 1.5rem;
+  border: 0;
+  border-radius: 0.8rem;
+  background: var(--ticket);
+  color: var(--ink);
+}
+.invite::backdrop {
+  background: rgb(0 0 0 / 0.7);
+}
+.invite svg {
+  display: block;
+  width: min(100%, 20rem);
+  margin: 1rem auto;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.25rem;
+}
+.row button {
+  flex: 1 1 auto;
+  border-color: var(--ink);
+  color: var(--ink);
+}
+.invite :focus-visible {
+  outline-color: var(--curtain);
+}

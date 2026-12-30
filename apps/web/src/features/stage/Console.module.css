@@ -1,0 +1,156 @@
+.console {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background: var(--stage);
+}
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  padding: 0.75rem clamp(1rem, 2.5vw, 2rem);
+  background: var(--curtain);
+}
+.top h1 {
+  flex: 1 1 12rem;
+  overflow-wrap: anywhere;
+  font-size: 1.25rem;
+  font-weight: 750;
+  line-height: 1.2;
+}
+.main {
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 1fr) minmax(19rem, 25rem);
+}
+.words {
+  display: flex;
+  flex-direction: column;
+  height: calc(100dvh - 4.5rem);
+  padding: 1.25rem clamp(1rem, 2.5vw, 2rem);
+  position: sticky;
+  top: 0;
+}
+.page {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.6rem;
+  overflow-y: auto;
+  font-size: clamp(1.4rem, 2.4vw, 2.1rem);
+  line-height: 1.35;
+}
+.page > :first-child {
+  margin-top: auto;
+}
+.page p {
+  color: var(--dim);
+}
+.page p:last-child {
+  color: var(--title);
+}
+.page p.open {
+  color: var(--light);
+}
+.page p.empty {
+  margin-block: auto;
+  color: var(--dim);
+  font: 800 clamp(1.8rem, 4.5vw, 3.6rem) / 1.05 var(--wide);
+  font-stretch: 120%;
+  letter-spacing: -0.03em;
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rail);
+}
+.controls > :first-child {
+  min-height: 3.5rem;
+  font-size: 1.15rem;
+}
+.status {
+  color: var(--dim);
+}
+.end {
+  margin-left: auto;
+}
+.sure {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-left: auto;
+}
+.trouble {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  background: var(--curtain-deep);
+}
+.side {
+  display: grid;
+  align-content: start;
+  gap: 1.75rem;
+  padding: 1.25rem;
+  background: var(--stage-2);
+}
+/* A ticket with a line of holes. */
+.ticket {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  align-items: center;
+  border-radius: 0.6rem;
+  background: var(--ticket);
+  color: var(--ink);
+}
+.ticket svg {
+  display: block;
+  width: 100%;
+  padding: 0.6rem;
+  border-right: 3px dotted var(--stage-2);
+}
+.ticket > div {
+  padding: 0.75rem 1rem;
+}
+.ticket h2 {
+  font-size: 1.05rem;
+}
+.code {
+  margin-top: 0.4rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.here {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+.keep li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0;
+}
+.keep li span {
+  flex: 1;
+}
+@media (max-width: 900px) {
+  .main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .words {
+    position: static;
+    height: auto;
+    min-height: 70dvh;
+  }
+  .page {
+    max-height: 60dvh;
+  }
+}
