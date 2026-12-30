@@ -135,6 +135,24 @@ describe('a talk', () => {
     await vi.waitFor(() => expect(readers()).toEqual({}), 5000);
   });
 
+  it('tells the other copies that its last phone is gone, before the answer ends', async () => {
+    const buses = new Set<LocalBus>();
+    const [one, two] = [
+      await start({ bus: new LocalBus(buses) }),
+      await start({ bus: new LocalBus(buses) }),
+    ];
+    const { code } = await speaker();
+    const laptop = await read(one, code);
+    const phone = await read(two, code, 'en');
+    const readers = () => laptop.events.filter(({ event }) => event === 'readers').at(-1)?.data;
+    await vi.waitFor(() => expect(readers()).toEqual({ en: 1 }), 5000);
+    const before = Date.now();
+    phone.stop();
+    await vi.waitFor(() => expect(readers()).toEqual({}));
+    // Not only with the next round, two seconds later.
+    expect(Date.now() - before).toBeLessThan(900);
+  });
+
   it('ends a stream before the provider does, and forgets the phone', async () => {
     const app = await start({ streamSeconds: 1 });
     const { code } = await speaker();

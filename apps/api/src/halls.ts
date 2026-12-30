@@ -67,7 +67,8 @@ export class Halls {
     return true;
   }
 
-  join(code: string, reader: Reader): () => void {
+  /** Returns a function to leave again. It is finished when the other copies know it. */
+  join(code: string, reader: Reader): () => Promise<void> {
     const hall = this.#get(code);
     hall.readers.add(reader);
     this.#size++;
@@ -77,10 +78,12 @@ export class Halls {
     }
     if (!reader.lang) reader.send('readers', this.#count(hall));
     this.#changed.add(code);
-    return () => {
+    return async () => {
       if (!hall.readers.delete(reader)) return;
       this.#size--;
       this.#changed.add(code);
+      // A provider freezes a copy without visitors at once, and then it cannot tell it any more.
+      if (!hall.readers.size) await this.#send(code, hall);
     };
   }
 
@@ -159,14 +162,14 @@ export class Halls {
       const hall = this.#halls.get(code);
       if (!hall) continue;
       this.#tellStage(hall);
-      this.#send(code, hall);
+      void this.#send(code, hall);
     }
     this.#changed.clear();
   }
 
-  #send(code: string, hall: Hall) {
+  async #send(code: string, hall: Hall) {
     const message = { type: 'readers', from: this.#name, readers: this.#here(hall) } as const;
-    this.#bus.publish(code, message).catch(() => {});
+    await this.#bus.publish(code, message).catch(() => {});
   }
 
   #tidy() {
@@ -177,7 +180,7 @@ export class Halls {
         if (now - at > GONE) isLess = hall.elsewhere.delete(name);
       }
       if (isLess) this.#tellStage(hall);
-      if (hall.readers.size) this.#send(code, hall);
+      if (hall.readers.size) void this.#send(code, hall);
       else if (now - hall.used > FORGET) {
         hall.leave();
         this.#halls.delete(code);
