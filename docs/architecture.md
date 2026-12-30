@@ -50,7 +50,11 @@ The laptop sends at most about one note each second and language, and each 6 sec
 | `GET /api/halls/:code/stream?lang=ur` | A stream of server-sent events for one phone |
 | `GET /api/health` | Whether it runs |
 
-A stream ends after 280 seconds, because a function on Vercel may run for 300. The browser connects again by itself, and the server gives it the last page. If nobody translates into a language yet, its readers get the speaker's own words.
+A stream ends after 280 seconds, because a function on Vercel may run for 300. The browser connects again by itself, and the server gives it the last page.
+
+When a phone leaves, Vercel only tells the server with `supportsCancellation` in `vercel.json`, and it freezes a copy that has no visitors. So a copy first tells the others that its last phone is gone, and then ends the answer.
+
+If nobody translates into a language yet, its readers get the speaker's own words.
 
 ## Rules
 
