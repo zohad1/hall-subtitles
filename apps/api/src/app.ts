@@ -131,13 +131,18 @@ export async function createApp(options: Options): Promise<FastifyInstance> {
       const beat = setInterval(() => response.write(':\n\n'), 20_000);
       // Not all at the same moment.
       const life = streamSeconds * (0.85 + Math.random() * 0.15);
-      const end = setTimeout(() => response.end(), life * 1000);
+      const end = setTimeout(stop, life * 1000);
       raw.on('close', stop);
       response.on('close', stop);
+      // On Vercel, a phone that leaves is an error of the request, and the answer stays open
+      // until we end it.
+      raw.on('error', stop);
       function stop() {
         clearInterval(beat);
         clearTimeout(end);
-        leave();
+        void leave().then(() => {
+          if (!response.writableEnded) response.end();
+        });
       }
     },
   );
