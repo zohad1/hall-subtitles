@@ -1,0 +1,1284 @@
+[
+  [8, 0, true],
+  [1052, 0, "good"],
+  [1075, 0, "good evening"],
+  [1418, 0, "good evening every"],
+  [1554, 0, "good evening every"],
+  [1658, 0, "good evening everybody"],
+  [2271, 0, "good evening everybody"],
+  [2388, 0, "good evening everybody and"],
+  [2496, 0, "good evening everybody and thank"],
+  [2576, 0, "good evening everybody and thank you"],
+  [2993, 0, "good evening everybody and thank you for"],
+  [3094, 0, "good evening everybody and thank you for"],
+  [3168, 0, "good evening everybody and thank you for coming"],
+  [3465, 0, "good evening everybody and thank you for coming to"],
+  [3584, 0, "good evening everybody and thank you for coming to"],
+  [3769, 0, "good evening everybody and thank you for coming to our"],
+  [3954, 0, "good evening everybody and thank you for coming to our school"],
+  [4016, 1, true],
+  [4052, 0, "good evening everybody and thank you for coming to our school"],
+  [4252, 0, "good evening everybody and thank you for coming to our school ton"],
+  [4367, 0, "good evening everybody and thank you for coming to our school ton"],
+  [4418, 0, "good evening everybody and thank you for coming to our school tonight"],
+  [4480, 0, "good evening everybody and thank you for coming to our school tonight"],
+  [5195, 0, "good evening everybody and thank you for coming to our school tonight"],
+  [5511, 0, "good evening everybody and thank you for coming to our school tonight my"],
+  [5519, 1, "my"],
+  [5585, 0, "good evening everybody and thank you for coming to our school tonight my name"],
+  [5651, 1, "my name"],
+  [5747, 0, "good evening everybody and thank you for coming to our school tonight my name is"],
+  [5760, 1, "my name is"],
+  [6100, 0, "good evening everybody and thank you for coming to our school tonight my name is"],
+  [6110, 1, "my name is"],
+  [6161, 0, "good evening everybody and thank you for coming to our school tonight my name is"],
+  [6220, 0, "good evening everybody and thank you for coming to our school"],
+  [6244, 1, "my name is"],
+  [6350, 1, "my name is"],
+  [6659, 1, "my name Isra"],
+  [6839, 1, "my name is"],
+  [7055, 1, "my name Isra and"],
+  [7188, 1, "my name Isra and I"],
+  [7200, 0, "good evening everybody and thank you for coming to our school I"],
+  [7316, 0, "good evening everybody and thank you for coming to our school and I Te"],
+  [7338, 1, "my name Isra and I Te"],
+  [7355, 0, "good evening everybody and thank you for coming to our school I Te"],
+  [7485, 1, "my name Isra and I teach"],
+  [7509, 0, "good evening everybody and thank you for coming to our school I teach"],
+  [7699, 1, "my name Isra and I teach my"],
+  [7792, 0, "good evening everybody and thank you for coming to our school"],
+  [7816, 1, "my name Isra and I teach my"],
+  [7826, 0, "good evening everybody and thank you for coming to our school I teach bi"],
+  [7861, 0, "good evening everybody and thank you for coming to our school I teach Biology"],
+  [7950, 1, "my name Isra and I teach myology"],
+  [8070, 1, "my name Isra and I teach myology"],
+  [8148, 1, "my name Isra and I teach myology in"],
+  [8169, 0, "good evening everybody and thank you for coming to our school I teach Biology in"],
+  [8307, 1, "my name Isra and I teach myology in the"],
+  [8315, 0, "good evening everybody and thank you for coming to our school I teach Biology in the"],
+  [8351, 1, "my name Isra and I teach myology in the"],
+  [8375, 0, "good evening everybody and thank you for coming to our school I teach Biology in the"],
+  [
+    8534,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the up"
+  ],
+  [8542, 1, "my name Isra and I teach myology in the up"],
+  [8646, 1, "my name Isra and I teach myology in the upper"],
+  [
+    8697,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper"
+  ],
+  [8709, 1, "my name Isra and I teach myology in the upper"],
+  [
+    8771,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper class"
+  ],
+  [8800, 1, "my name Isra and I teach myology in the upper class"],
+  [
+    8856,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper class"
+  ],
+  [8870, 1, "my name Isra and I teach myology in the upper class"],
+  [
+    8974,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes"
+  ],
+  [8994, 1, "my name Isra and I teach myology in the upper classes"],
+  [9228, 1, "my name Isra and I teach myology in the upper classes"],
+  [
+    9293,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes"
+  ],
+  [9873, 1, "my name Isra and I teach myology in the upper classes"],
+  [
+    9874,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes"
+  ],
+  [
+    10253,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before"
+  ],
+  [10272, 1, "my name Isra and I teach myology in the upper classes before"],
+  [
+    10603,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we"
+  ],
+  [10616, 1, "my name Isra and I teach myology in the upper classes before we"],
+  [10802, 1, "my name Isra and I teach myology in the upper classes before we beg"],
+  [10961, 1, "my name Isra and I teach myology in the upper classes before we beg"],
+  [10979, 1, "my name Isra and I teach myology in the upper classes before we begin"],
+  [
+    11143,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we beg"
+  ],
+  [11161, 1, "my name Isra and I teach myology in the upper classes before we begin"],
+  [
+    11207,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we beg"
+  ],
+  [
+    11223,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin"
+  ],
+  [
+    11260,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin"
+  ],
+  [
+    11524,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please"
+  ],
+  [
+    11542,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please"
+  ],
+  [11574, 1, "my name Isra and I teach myology in the upper classes before we begin please"],
+  [11582, 1, "my name Isra and I teach myology in the upper classes before we begin please"],
+  [11891, 1, "my name Isra and I teach myology in the upper classes before we begin please switch"],
+  [
+    11933,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch"
+  ],
+  [
+    12048,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch"
+  ],
+  [12064, 1, "my name Isra and I teach myology in the upper classes before we begin please switch"],
+  [
+    12217,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your"
+  ],
+  [
+    12221,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your"
+  ],
+  [
+    12520,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone"
+  ],
+  [
+    12543,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phone"
+  ],
+  [
+    12558,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone"
+  ],
+  [
+    12668,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones"
+  ],
+  [
+    12749,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone is"
+  ],
+  [
+    12795,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone is"
+  ],
+  [
+    12826,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to"
+  ],
+  [
+    12879,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to"
+  ],
+  [
+    13181,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to Si"
+  ],
+  [
+    13201,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent"
+  ],
+  [
+    13384,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to Si"
+  ],
+  [
+    13402,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent"
+  ],
+  [
+    13414,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent"
+  ],
+  [
+    13435,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent"
+  ],
+  [
+    13447,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent"
+  ],
+  [
+    13683,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent"
+  ],
+  [
+    13725,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent"
+  ],
+  [
+    13921,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but"
+  ],
+  [
+    13939,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but"
+  ],
+  [
+    14135,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do"
+  ],
+  [
+    14140,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do"
+  ],
+  [
+    14216,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not"
+  ],
+  [
+    14271,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not"
+  ],
+  [
+    14491,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put"
+  ],
+  [
+    14502,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put"
+  ],
+  [
+    14520,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put"
+  ],
+  [
+    14683,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the"
+  ],
+  [
+    14730,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the"
+  ],
+  [
+    14758,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put them"
+  ],
+  [
+    14824,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put them"
+  ],
+  [
+    14867,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile"
+  ],
+  [
+    14919,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile"
+  ],
+  [
+    15042,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile"
+  ],
+  [
+    15079,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile"
+  ],
+  [
+    15225,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile"
+  ],
+  [
+    15256,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile"
+  ],
+  [
+    15709,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile"
+  ],
+  [
+    15722,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile"
+  ],
+  [
+    16021,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile ton"
+  ],
+  [
+    16041,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile ton"
+  ],
+  [
+    16134,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight"
+  ],
+  [
+    16212,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight"
+  ],
+  [
+    16367,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your"
+  ],
+  [
+    16381,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your"
+  ],
+  [
+    16575,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone"
+  ],
+  [
+    16592,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone"
+  ],
+  [
+    16720,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone"
+  ],
+  [
+    16793,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone"
+  ],
+  [
+    16968,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone was"
+  ],
+  [
+    16977,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone was"
+  ],
+  [
+    17049,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone was"
+  ],
+  [
+    17066,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone was"
+  ],
+  [
+    17090,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show"
+  ],
+  [
+    17139,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show"
+  ],
+  [
+    17220,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone was sure"
+  ],
+  [
+    17231,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone was sure"
+  ],
+  [
+    17264,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you"
+  ],
+  [
+    17357,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone was sure you"
+  ],
+  [
+    17374,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you"
+  ],
+  [
+    17452,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every"
+  ],
+  [
+    17473,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every"
+  ],
+  [
+    17692,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every"
+  ],
+  [
+    17755,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word"
+  ],
+  [
+    17767,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word"
+  ],
+  [
+    17926,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word"
+  ],
+  [
+    18051,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that"
+  ],
+  [
+    18051,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word"
+  ],
+  [
+    18051,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that"
+  ],
+  [
+    18051,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that"
+  ],
+  [
+    18171,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that"
+  ],
+  [
+    18218,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I"
+  ],
+  [
+    18295,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say"
+  ],
+  [
+    18338,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I"
+  ],
+  [
+    18408,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say"
+  ],
+  [
+    18408,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say"
+  ],
+  [
+    18408,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say"
+  ],
+  [
+    18656,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say"
+  ],
+  [
+    18656,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say"
+  ],
+  [
+    18777,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say"
+  ],
+  [
+    18782,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say"
+  ],
+  [
+    18893,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say"
+  ],
+  [
+    19020,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in"
+  ],
+  [
+    19024,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say"
+  ],
+  [
+    19046,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in"
+  ],
+  [
+    19286,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the"
+  ],
+  [
+    19325,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the"
+  ],
+  [
+    19407,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language"
+  ],
+  [
+    19407,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language"
+  ],
+  [
+    19653,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language"
+  ],
+  [
+    19653,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language"
+  ],
+  [
+    19777,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that"
+  ],
+  [
+    19777,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that"
+  ],
+  [
+    19909,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that"
+  ],
+  [
+    19909,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that"
+  ],
+  [
+    19952,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you"
+  ],
+  [
+    20056,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you"
+  ],
+  [
+    20108,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read"
+  ],
+  [
+    20176,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read"
+  ],
+  [
+    20333,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best"
+  ],
+  [
+    20361,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best"
+  ],
+  [
+    20492,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best"
+  ],
+  [
+    20517,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best"
+  ],
+  [
+    20682,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best"
+  ],
+  [
+    20701,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best"
+  ],
+  [
+    21251,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best"
+  ],
+  [
+    21270,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best"
+  ],
+  [
+    21650,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let"
+  ],
+  [
+    21673,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let"
+  ],
+  [
+    21825,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me"
+  ],
+  [
+    21933,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me"
+  ],
+  [
+    22010,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start"
+  ],
+  [
+    22038,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start"
+  ],
+  [
+    22308,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start"
+  ],
+  [
+    22322,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with"
+  ],
+  [
+    22346,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with"
+  ],
+  [
+    22401,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with"
+  ],
+  [
+    22418,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with"
+  ],
+  [
+    22537,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the"
+  ],
+  [
+    22610,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the"
+  ],
+  [
+    22616,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the"
+  ],
+  [
+    22641,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple"
+  ],
+  [
+    22661,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple"
+  ],
+  [
+    22865,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple"
+  ],
+  [
+    22895,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple"
+  ],
+  [
+    23089,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question"
+  ],
+  [
+    23115,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question"
+  ],
+  [
+    23225,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question"
+  ],
+  [
+    23251,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question"
+  ],
+  [
+    24118,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question"
+  ],
+  [
+    24136,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question"
+  ],
+  [
+    24445,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how"
+  ],
+  [
+    24532,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how"
+  ],
+  [
+    24547,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much"
+  ],
+  [
+    24665,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much"
+  ],
+  [
+    25021,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water"
+  ],
+  [
+    25039,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water"
+  ],
+  [
+    25072,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water"
+  ],
+  [
+    25126,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water"
+  ],
+  [
+    25207,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did"
+  ],
+  [
+    25254,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did"
+  ],
+  [
+    25517,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you"
+  ],
+  [
+    25523,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you"
+  ],
+  [
+    25556,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink"
+  ],
+  [
+    25568,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink"
+  ],
+  [
+    25614,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink"
+  ],
+  [
+    25636,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink"
+  ],
+  [
+    25833,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today"
+  ],
+  [
+    25854,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today"
+  ],
+  [
+    25880,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today"
+  ],
+  [
+    25982,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today"
+  ],
+  [
+    26014,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today"
+  ],
+  [
+    26134,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today"
+  ],
+  [
+    26153,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today"
+  ],
+  [
+    26754,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today"
+  ],
+  [
+    26762,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today"
+  ],
+  [
+    27171,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today most"
+  ],
+  [
+    27270,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today most"
+  ],
+  [
+    27487,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today most of"
+  ],
+  [
+    27510,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today most of"
+  ],
+  [
+    27642,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today most of US"
+  ],
+  [
+    27683,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today"
+  ],
+  [
+    27851,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today"
+  ],
+  [
+    30667,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we"
+  ],
+  [
+    30736,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today"
+  ],
+  [
+    31678,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and"
+  ],
+  [
+    31928,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we"
+  ],
+  [
+    31943,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we"
+  ],
+  [
+    31949,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today"
+  ],
+  [
+    32183,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we for"
+  ],
+  [
+    32231,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today and"
+  ],
+  [
+    32249,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget"
+  ],
+  [
+    32265,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget"
+  ],
+  [
+    32280,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about"
+  ],
+  [
+    32346,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about"
+  ],
+  [
+    32466,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today and we"
+  ],
+  [
+    32592,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it"
+  ],
+  [
+    32664,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it"
+  ],
+  [
+    32779,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today and we for"
+  ],
+  [
+    32822,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today and we forget"
+  ],
+  [
+    32835,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it"
+  ],
+  [
+    32861,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today"
+  ],
+  [
+    32871,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today and we forget about"
+  ],
+  [
+    32988,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today and we forget about it"
+  ],
+  [
+    33039,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today and we forget about it"
+  ],
+  [
+    33398,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today and we forget about it"
+  ],
+  [
+    33419,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it"
+  ],
+  [
+    33771,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today"
+  ],
+  [
+    33824,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it but"
+  ],
+  [
+    33986,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it"
+  ],
+  [
+    34279,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it need"
+  ],
+  [
+    34346,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs"
+  ],
+  [
+    34538,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do"
+  ],
+  [
+    34647,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not"
+  ],
+  [
+    34914,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not for"
+  ],
+  [
+    34921,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not for"
+  ],
+  [
+    34995,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget"
+  ],
+  [
+    35112,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget"
+  ],
+  [
+    35234,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget"
+  ],
+  [
+    35893,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget"
+  ],
+  [
+    36313,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget every"
+  ],
+  [
+    36552,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday"
+  ],
+  [
+    37156,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday"
+  ],
+  [
+    38175,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday and"
+  ],
+  [
+    38397,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday"
+  ],
+  [
+    38967,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday and"
+  ],
+  [
+    39343,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday"
+  ],
+  [
+    40076,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday and"
+  ],
+  [
+    40100,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today and"
+  ],
+  [
+    40175,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today"
+  ],
+  [
+    40507,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday and the"
+  ],
+  [
+    40528,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday and they"
+  ],
+  [
+    40650,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday and they send"
+  ],
+  [
+    40670,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday and they send"
+  ],
+  [
+    40752,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday"
+  ],
+  [
+    44541,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday and"
+  ],
+  [
+    44885,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday and 4"
+  ],
+  [
+    44948,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday last year"
+  ],
+  [
+    45586,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday last year"
+  ],
+  [
+    53428,
+    0,
+    "good evening everybody and thank you for coming to our school I teach Biology in the upper classes before we begin please switch your phone to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today"
+  ],
+  [
+    55851,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday last year 200 and 45 in this town"
+  ],
+  [
+    56149,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday last year"
+  ],
+  [
+    60592,
+    1,
+    "my name Isra and I teach myology in the upper classes before we begin please switch your phones to silent but do not put the mobile tonight your phone will show you every word that I say in the language that you read best let me start with the simple question how much water did you drink today we drink and we forget about it needs do not forget everyday last year"
+  ]
+]
